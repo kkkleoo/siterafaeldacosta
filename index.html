@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Celeste — Suba a Montanha</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+
+<body>
+  <!-- Acessibilidade -->
+  <div id="acessibilidade">
+    <button id="botao-acessibilidade" aria-expanded="false" aria-controls="opcoes-acessibilidade" title="Acessibilidade">♿</button>
+    <ul id="opcoes-acessibilidade" class="lista-acessibilidade">
+      <li><button id="aumentar-fonte">A+</button></li>
+      <li><button id="diminuir-fonte">A-</button></li>
+      <li><button id="alterna-contraste">Contraste</button></li>
+    </ul>
+  </div>
+
+  <header class="p-4 cabecalho">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <img src="img/logoce.jpeg" alt="Logo Celeste" class="nav-img"/>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link" href="#celeste">Sobre</a></li>
+        <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section id="inicio" class="hero bloco">
+      <div class="hero-conteudo">
+        <h1 class="titulo">Suba. Caia. Aprenda. Suba de novo.</h1>
+        <p class="lead">Um platformer preciso sobre desafios, ansiedade e superação pessoal.</p>
+        <a href="#celeste" class="btn btn-cta">Conheça a Montanha</a>
+      </div>
+      <div class="hero-imagem">
+      </div>
+    </section>
+
+    <section id="celeste" class="bloco">
+      <div class="row align-items-center g-4">
+        <div class="col-md-6">
+          <img src="img/madeline.jpeg" class="img-fluid rounded-4" alt="Madeline">
+        </div>
+        <div class="col-md-6">
+          <h2>Sobre o jogo</h2>
+          <p>Celeste combina controles responsivos, trilha sonora marcante e narrativa sensível.
+            Cada tela é um quebra-cabeça de precisão. Cada queda, um passo rumo ao topo.</p>
+          <ul class="lista-destaques">
+            <li>Pixel art inspiradora</li>
+            <li>Mecânicas de dash e wall-jump</li>
+            <li>História sobre saúde mental e coragem</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="bloco">
+      <h2 class="text-center mb-4">Galeria</h2>
+      <div class="row g-3">
+        <div class="col-md-3"><img src="img/galeria1.jpg" class="img-fluid rounded-3" alt=""></div>
+        <div class="col-md-3"><img src="img/galeria2.jpg" class="img-fluid rounded-3" alt=""></div>
+        <div class="col-md-3"><img src="img/galeria3.jpg" class="img-fluid rounded-3" alt=""></div>
+        <div class="col-md-3"><img src="img/galeria4.jpg" class="img-fluid rounded-3" alt=""></div>
+      </div>
+    </section>
+
+    <section id="contato" class="bloco">
+      <div class="container maxw">
+        <h2 class="text-center mb-3">Fale conosco</h2>
+        <form class="card card-form p-4">
+          <div class="mb-3">
+            <label for="nome" class="form-label">Nome</label>
+            <input id="nome" class="form-control" type="text">
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">E-mail</label>
+            <input id="email" class="form-control" type="email">
+          </div>
+          <div class="mb-3">
+            <label for="mensagem" class="form-label">Mensagem</label>
+            <textarea id="mensagem" class="form-control" rows="4"></textarea>
+          </div>
+          <button class="btn btn-cta w-100" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="texto-centro p-4 rodape">
+    <p>Projeto de fã inspirado em Celeste — sem fins comerciais.</p>
+  </footer>
+
+  <script src="https://unpkg.com/scrollreveal"></script>
+  <script src="script.js"></script>
+</body>
+</html>
